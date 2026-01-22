@@ -2,88 +2,116 @@
 <h3 align="center">AI & Machine Learning Enthusiast | NLP • LLM • RAG • Automation</h3>
 
 <p align="center">
-  Building intelligent systems with real-world impact
+  🚀 Building intelligent systems with real-world impact
 </p>
 
 ---
 
 ## 🧠 About Me
 - 🎓 Software Engineering student (7th Semester)
-- 🤖 Focused on **Artificial Intelligence & Machine Learning**
-- 🧩 Hands-on experience with **NLP, LLMs, RAG, and AI Agents**
-- 🔁 Automating AI pipelines using **n8n**
-- 📊 Strong foundation in **DSA & problem solving (Leetcode)**
-- 🎯 Long-term goal: **AI Researcher & AI industry Expart**
+- 🤖 Focused on Artificial Intelligence & Machine Learning
+- 🧩 Hands-on experience with NLP, LLMs, RAG, and AI Agents
+- 🔁 Designing AI automation pipelines
+- 📊 Strong problem-solving foundation
+- 🎯 Goal: AI Researcher & AI Industry Expert
 
 ---
 
 ## 🛠️ AI / ML Tech Stack
 
 ### 🧠 Core AI & ML
-- Machine Learning
-- Deep Learning
-- Model Training & Evaluation
-- Multi-output Neural Networks
+<p>
+  <a href="https://www.tensorflow.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=tensorflow" />
+  </a>
+  <a href="https://keras.io/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=keras" />
+  </a>
+  <a href="https://scikit-learn.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=sklearn" />
+  </a>
+</p>
 
-### 📝 NLP
-- Text Preprocessing
-- Tokenization & Padding
-- Embeddings
-- Emotion / Hate / Violence Classification
-- Transformer-based Pipelines
+---
+
+### 📝 NLP & Transformers
+<p>
+  <a href="https://huggingface.co/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=python" />
+  </a>
+  <a href="https://huggingface.co/transformers/" target="_blank">
+    <img src="https://img.shields.io/badge/🤗%20Transformers-FFD21F?style=for-the-badge" />
+  </a>
+</p>
+
+---
 
 ### 🤖 LLM Ecosystem
-- OpenAI API
-- Gemini API
-- Prompt Engineering
-- LLM-based Chatbots
-- Function Calling
-- AI Agents
+<p>
+  <a href="https://platform.openai.com/" target="_blank">
+    <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai" />
+  </a>
+  <a href="https://ai.google.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google" />
+  </a>
+</p>
+
+---
 
 ### 📚 RAG & Vector Search
-- Retrieval Augmented Generation (RAG)
-- FAISS
-- Pinecone
-- Document Chunking & Embeddings
-- Top-K Semantic Retrieval
+<p>
+  <a href="https://faiss.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/FAISS-005571?style=for-the-badge" />
+  </a>
+  <a href="https://www.pinecone.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Pinecone-0A0A0A?style=for-the-badge" />
+  </a>
+</p>
 
-### 🔗 AI Automation
-- n8n Workflow Automation
-- AI + API Orchestration
-- Autonomous Task Pipelines
-- Agent-based Systems (CrewAI, LangChain)
+---
+
+### 🔗 AI Automation & Agents
+<p>
+  <a href="https://n8n.io/" target="_blank">
+    <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n" />
+  </a>
+  <a href="https://www.langchain.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+  </a>
+  <a href="https://www.crewai.com/" target="_blank">
+    <img src="https://img.shields.io/badge/CrewAI-000000?style=for-the-badge" />
+  </a>
+</p>
 
 ---
 
 ## 💻 Programming & Tools
-- **Languages:** Python, Java, C++, SQL
-- **Frameworks:** TensorFlow, Keras, Flask
-- **Databases:** MySQL, Vector DBs
-- **Platforms:** Hugging Face Spaces, GitHub
-- **Dev Tools:** Git, VS Code
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,sql,flask,mysql,git,github,vscode" />
+</p>
 
 ---
 
 ## 🚀 AI Projects
 
 ### 🔹 Emotion, Hate & Violence Detection System
-- Multi-input, multi-output NLP model
-- Separate emotion, violence, and hate classifiers
-- Built using TensorFlow & Keras
+- Multi-input, multi-output NLP architecture  
+- Emotion, violence & hate classifiers  
+- Deep learning-based pipeline  
 
 ### 🔹 RAG-based Document Chatbot
-- Context-aware Q&A system
-- FAISS / Pinecone for semantic retrieval
-- LLM-powered responses
+- Context-aware semantic Q&A  
+- Vector-based document retrieval  
+- LLM-driven responses  
 
 ### 🔹 AI Automation Pipelines
-- AI workflows using n8n
-- API chaining + decision logic
-- Scalable automation design
+- Autonomous workflows  
+- API-driven decision systems  
+- Scalable orchestration  
 
 ### 🔹 Inventory Intelligence System
-- Stock prediction & alert logic
-- Reporting and recommendation engine
+- Stock prediction logic  
+- Alert & reporting engine  
 
 ---
 
@@ -99,19 +127,27 @@
 ---
 
 ## 🌱 Currently Exploring
-- Transformers & Attention Mechanisms
-- LLM Agents & Multi-step Reasoning
-- LangGraph
-- AI System Design
-- Research-oriented AI Projects
+<p>
+  <img src="https://img.shields.io/badge/Transformers-Attention--Mechanism-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM--Agents-Multi--Step--Reasoning-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI--System--Design-Research--Focused-green?style=for-the-badge" />
+</p>
 
 ---
 
 ## 📫 Connect
-- GitHub: https://github.com/mohammad70623
-- LinkedIn: https://www.linkedin.com/in/mohammad-51a10a287/
-- Email: mohammad70623@gmail.com
+<p>
+  <a href="https://github.com/mohammad70623">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/mohammad-51a10a287/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:mohammad70623@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
 
 ---
 
-⭐ *Turning data into intelligence, and intelligence into systems.*
+⭐ **Turning data into intelligence, and intelligence into systems.**
