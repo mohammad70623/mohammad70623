@@ -1,5 +1,5 @@
-<h1 align="center">Mo Hammad</h1>
-<h3 align="center">AI & Machine Learning Engineer (in training)</h3>
+<h1 align="center">Mohammad</h1>
+<h3 align="center">AI & Machine Learning Engineer</h3>
 
 <p align="center">
 Artificial Intelligence • NLP • LLMs • RAG • Intelligent Automation
