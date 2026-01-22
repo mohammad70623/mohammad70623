@@ -1,153 +1,128 @@
-<h1 align="center">Hi 👋, I'm Mo Hammad</h1>
-<h3 align="center">AI & Machine Learning Enthusiast | NLP • LLM • RAG • Automation</h3>
+<h1 align="center">Mo Hammad</h1>
+<h3 align="center">AI & Machine Learning Engineer (in training)</h3>
 
 <p align="center">
-  🚀 Building intelligent systems with real-world impact
+Artificial Intelligence • NLP • LLMs • RAG • Intelligent Automation
 </p>
 
 ---
 
-## 🧠 About Me
-- 🎓 Software Engineering student (7th Semester)
-- 🤖 Focused on Artificial Intelligence & Machine Learning
-- 🧩 Hands-on experience with NLP, LLMs, RAG, and AI Agents
-- 🔁 Designing AI automation pipelines
-- 📊 Strong problem-solving foundation
-- 🎯 Goal: AI Researcher & AI Industry Expert
+## Profile Summary
+Software Engineering student with a strong focus on Artificial Intelligence and Machine Learning.  
+Experienced in building NLP systems, LLM-powered applications, and RAG-based knowledge systems.  
+Interested in AI research, scalable AI systems, and industry-grade ML solutions.
 
 ---
 
-## 🛠️ AI / ML Tech Stack
+## Education
+🎓 **BSc in Software Engineering**  
+7th Semester
 
-### 🧠 Core AI & ML
+---
+
+## Technical Expertise
+
+### Artificial Intelligence & Machine Learning
 <p>
-  <a href="https://www.tensorflow.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=tensorflow" />
-  </a>
-  <a href="https://keras.io/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=keras" />
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=sklearn" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=tensorflow,keras,sklearn" />
 </p>
+
+- Machine Learning & Deep Learning  
+- Model training, evaluation, and optimization  
+- Multi-output neural architectures  
 
 ---
 
-### 📝 NLP & Transformers
+### Natural Language Processing
 <p>
-  <a href="https://huggingface.co/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=python" />
-  </a>
-  <a href="https://huggingface.co/transformers/" target="_blank">
-    <img src="https://img.shields.io/badge/🤗%20Transformers-FFD21F?style=for-the-badge" />
-  </a>
+  <img src="https://img.shields.io/badge/Transformers-Research%20Grade-informational?style=flat" />
+  <img src="https://img.shields.io/badge/NLP-Text%20Classification-informational?style=flat" />
 </p>
+
+- Text preprocessing and tokenization  
+- Embedding-based semantic modeling  
+- Emotion, hate speech, and violence classification  
+- Transformer-based pipelines  
 
 ---
 
-### 🤖 LLM Ecosystem
+### Large Language Models & RAG
 <p>
-  <a href="https://platform.openai.com/" target="_blank">
-    <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai" />
-  </a>
-  <a href="https://ai.google.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google" />
-  </a>
+  <img src="https://img.shields.io/badge/LLM-Application%20Development-informational?style=flat" />
+  <img src="https://img.shields.io/badge/RAG-Information%20Retrieval-informational?style=flat" />
 </p>
+
+- LLM-powered chat and Q&A systems  
+- Retrieval-Augmented Generation pipelines  
+- Vector similarity search and top-K retrieval  
+- Prompt design and response grounding  
 
 ---
 
-### 📚 RAG & Vector Search
+### Intelligent Automation & Agents
 <p>
-  <a href="https://faiss.ai/" target="_blank">
-    <img src="https://img.shields.io/badge/FAISS-005571?style=for-the-badge" />
-  </a>
-  <a href="https://www.pinecone.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Pinecone-0A0A0A?style=for-the-badge" />
-  </a>
+  <img src="https://img.shields.io/badge/AI%20Automation-Workflow%20Orchestration-informational?style=flat" />
 </p>
+
+- AI-driven workflow automation  
+- API orchestration and decision logic  
+- Agent-based system design  
 
 ---
 
-### 🔗 AI Automation & Agents
-<p>
-  <a href="https://n8n.io/" target="_blank">
-    <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n" />
-  </a>
-  <a href="https://www.langchain.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
-  </a>
-  <a href="https://www.crewai.com/" target="_blank">
-    <img src="https://img.shields.io/badge/CrewAI-000000?style=for-the-badge" />
-  </a>
-</p>
-
----
-
-## 💻 Programming & Tools
+## Programming & Tools
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,cpp,sql,flask,mysql,git,github,vscode" />
 </p>
 
 ---
 
-## 🚀 AI Projects
+## Selected Projects
 
-### 🔹 Emotion, Hate & Violence Detection System
+### Emotion, Hate & Violence Detection System
 - Multi-input, multi-output NLP architecture  
-- Emotion, violence & hate classifiers  
-- Deep learning-based pipeline  
+- Separate classifiers for emotion, violence, and hate speech  
+- Implemented using deep learning frameworks  
 
-### 🔹 RAG-based Document Chatbot
-- Context-aware semantic Q&A  
-- Vector-based document retrieval  
-- LLM-driven responses  
+### RAG-Based Document Chatbot
+- Context-aware document question answering  
+- Semantic retrieval using vector databases  
+- LLM-driven response generation  
 
-### 🔹 AI Automation Pipelines
-- Autonomous workflows  
-- API-driven decision systems  
-- Scalable orchestration  
+### AI Automation Pipelines
+- End-to-end AI workflow orchestration  
+- Scalable automation design for AI tasks  
 
-### 🔹 Inventory Intelligence System
-- Stock prediction logic  
-- Alert & reporting engine  
+### Inventory Intelligence System
+- Stock monitoring and prediction logic  
+- Reporting and alert mechanisms  
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohammad70623&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mohammad70623&show_icons=true&theme=default" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammad70623&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammad70623&theme=default" />
 </p>
 
 ---
 
-## 🌱 Currently Exploring
-<p>
-  <img src="https://img.shields.io/badge/Transformers-Attention--Mechanism-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM--Agents-Multi--Step--Reasoning-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI--System--Design-Research--Focused-green?style=for-the-badge" />
-</p>
+## Current Focus
+- Transformer architectures and attention mechanisms  
+- LLM agents and multi-step reasoning  
+- AI system design for production environments  
+- Research-oriented AI development  
 
 ---
 
-## 📫 Connect
-<p>
-  <a href="https://github.com/mohammad70623">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohammad-51a10a287/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:mohammad70623@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+## Contact
+- GitHub: https://github.com/mohammad70623  
+- LinkedIn: https://www.linkedin.com/in/mohammad-51a10a287/  
+- Email: mohammad70623@gmail.com  
 
 ---
 
-⭐ **Turning data into intelligence, and intelligence into systems.**
+*Focused on building reliable, explainable, and scalable AI systems.*
